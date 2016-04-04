@@ -12,5 +12,5 @@ Un WebView que nos dejara ver la página del chat, que se usará para ver los me
 Este proyecto tiene varias clases java, entre ellas:<br/>
 * <b>Palabras</b>:Extiende un fragment y en el ejecuta el hilo que recoge de la base de datos.
 * <b>chat</b>:Extiende un fragment y recoge una url, que es la dirección del chat en la red.
-<br/>
+
 Para poder realizar esta aplicación se ha tenido que implementar y compilar la libreria jdbc.mysql en android y realizar la conexión hacia la página deonde se encuentra la base de datos.
