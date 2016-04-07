@@ -14,3 +14,5 @@ Este proyecto tiene varias clases java, entre ellas:<br/>
 * <b>chat</b>:Extiende un fragment y recoge una url, que es la dirección del chat en la red.
 
 Para poder realizar esta aplicación se ha tenido que implementar y compilar la libreria jdbc.mysql en android y realizar la conexión hacia la página deonde se encuentra la base de datos.
+La conexión la he realizado a través del método AsyncTask.
+Y el chat, que lo tienes en internet, se trata de un de un proyecto en node.js absolutamente anonimo.
