@@ -16,3 +16,7 @@ Este proyecto tiene varias clases java, entre ellas:<br/>
 Para poder realizar esta aplicación se ha tenido que implementar y compilar la libreria jdbc.mysql en android y realizar la conexión hacia la página deonde se encuentra la base de datos.<br/>
 La conexión la he realizado a través del método AsyncTask.<br/>
 Y el chat, que lo tienes en internet, se trata de un de un proyecto en node.js absolutamente anonimo.<br/>
+
+<br/>
+<b>Los mayores problemas</b><br/>
+Es la conexion a la base de datos remota desde android ya que da muchos errores, por ejemplo, permisos o drivers
